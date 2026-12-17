@@ -333,7 +333,7 @@ class HandTracker: NSObject, ObservableObject, AVCaptureVideoDataOutputSampleBuf
                 return
             }
             let screen = UIScreen.main.bounds
-            let x = indexTip.location.x* screen.width
+            let x = indexTip.location.x * screen.width
             let y = (1 - indexTip.location.y) * screen.height
 
             DispatchQueue.main.async {
