@@ -173,7 +173,7 @@ struct ContentView: View {
             case .orange:
                 canColors[1] = .fanta
             case .green:
-                canColors[2] = .sprite
+                canColors[3] = .sprite
             }
             checkResult()
         }
