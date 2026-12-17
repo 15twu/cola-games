@@ -16,6 +16,12 @@ jobs:
       - name: Install XcodeGen
         run: brew install xcodegen
 
+      - name: Convert AppIcon to 1024x1024 RGB PNG
+        run: |
+          if [ -f "SodaRollerAR/Assets.xcassets/AppIcon.appiconset/AppIcon.png" ]; then
+            sips -s format png -z 1024 1024 SodaRollerAR/Assets.xcassets/AppIcon.appiconset/AppIcon.png
+          fi
+
       - name: Generate Xcode Project
         run: xcodegen generate
 
